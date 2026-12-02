@@ -75,6 +75,19 @@ Email-Threat-Investigation/
 - Incident Documentation
 - SOC Investigation Workflow
 
+
+
+## Investigation Screenshots
+
+### Emotet Malware Detection
+![Emotet Detection](Evidence/emotet_detection.png.png)
+
+### Email Quarantine
+![Email Quarantine](Evidence/email_quarantine.png.png)
+
+### Kibana Investigation
+![Kibana Investigation](Evidence/kibana_investigation.png.png)
+
 ## Disclaimer
 
 This project was conducted in a cybersecurity training lab environment for educational purposes.
